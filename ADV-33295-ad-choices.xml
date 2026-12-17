@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="adv-33295-adchoices">
+    <InLine>
+      <AdSystem>Ogury test</AdSystem>
+      <AdTitle>ADV-33295 AdChoices icon</AdTitle>
+      <Error><![CDATA[https://example.com/adv-33295/adchoices?e=error&code=[ERRORCODE]]]></Error>
+      <Impression><![CDATA[https://example.com/adv-33295/adchoices?e=impression]]></Impression>
+      <Creatives>
+        <Creative id="adv-33295-adchoices-linear">
+          <Linear>
+            <Duration>00:00:15.018</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/adv-33295/adchoices?e=start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/adv-33295/adchoices?e=firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/adv-33295/adchoices?e=midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/adv-33295/adchoices?e=thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/adv-33295/adchoices?e=complete]]></Tracking>
+              <Tracking event="mute"><![CDATA[https://example.com/adv-33295/adchoices?e=mute]]></Tracking>
+              <Tracking event="unmute"><![CDATA[https://example.com/adv-33295/adchoices?e=unmute]]></Tracking>
+              <Tracking event="pause"><![CDATA[https://example.com/adv-33295/adchoices?e=pause]]></Tracking>
+              <Tracking event="resume"><![CDATA[https://example.com/adv-33295/adchoices?e=resume]]></Tracking>
+              <Tracking event="skip"><![CDATA[https://example.com/adv-33295/adchoices?e=skip]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://ogury.com/]]></ClickThrough>
+              <ClickTracking><![CDATA[https://example.com/adv-33295/adchoices?e=click]]></ClickTracking>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1280" height="720" bitrate="1500" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-1280x720.mp4]]></MediaFile>
+            </MediaFiles>
+            <Icons>
+              <Icon program="AdChoices" width="40" height="40" xPosition="right" yPosition="top">
+                <StaticResource creativeType="image/png"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/adchoices-icon.png]]></StaticResource>
+                <IconClicks>
+                  <IconClickThrough><![CDATA[https://optout.aboutads.info/]]></IconClickThrough>
+                  <IconClickTracking><![CDATA[https://example.com/adv-33295/adchoices?e=icon_click]]></IconClickTracking>
+                </IconClicks>
+                <IconViewTracking><![CDATA[https://example.com/adv-33295/adchoices?e=icon_view]]></IconViewTracking>
+              </Icon>
+            </Icons>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
