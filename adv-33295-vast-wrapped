@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="ogury-test-wrapper-ima">
+    <Wrapper>
+      <AdSystem>Ogury test wrapper</AdSystem>
+      <VASTAdTagURI><![CDATA[https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_ad_samples&sz=640x480&cust_params=sample_ct%3Dlinear&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s&correlator=]]></VASTAdTagURI>
+      <Error><![CDATA[https://example.com/ogury-wrapper?e=error&code=[ERRORCODE]]]></Error>
+      <Impression><![CDATA[https://example.com/ogury-wrapper?e=impression]]></Impression>
+      <Creatives>
+        <Creative>
+          <Linear>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/ogury-wrapper?e=start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/ogury-wrapper?e=firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/ogury-wrapper?e=midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/ogury-wrapper?e=thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/ogury-wrapper?e=complete]]></Tracking>
+              <Tracking event="mute"><![CDATA[https://example.com/ogury-wrapper?e=mute]]></Tracking>
+              <Tracking event="unmute"><![CDATA[https://example.com/ogury-wrapper?e=unmute]]></Tracking>
+              <Tracking event="pause"><![CDATA[https://example.com/ogury-wrapper?e=pause]]></Tracking>
+              <Tracking event="resume"><![CDATA[https://example.com/ogury-wrapper?e=resume]]></Tracking>
+              <Tracking event="skip"><![CDATA[https://example.com/ogury-wrapper?e=skip]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickTracking><![CDATA[https://example.com/ogury-wrapper?e=click]]></ClickTracking>
+            </VideoClicks>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </Wrapper>
+  </Ad>
+</VAST>
