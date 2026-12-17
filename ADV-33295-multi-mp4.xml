@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="adv-33295-multi-media">
+    <InLine>
+      <AdSystem>Ogury test</AdSystem>
+      <AdTitle>ADV-33295 several media files</AdTitle>
+      <Error><![CDATA[https://example.com/adv-33295/multi?e=error&code=[ERRORCODE]]]></Error>
+      <Impression><![CDATA[https://example.com/adv-33295/multi?e=impression]]></Impression>
+      <Creatives>
+        <Creative id="adv-33295-multi-media-linear">
+          <Linear>
+            <Duration>00:00:15.018</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/adv-33295/multi?e=start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/adv-33295/multi?e=firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/adv-33295/multi?e=midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/adv-33295/multi?e=thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/adv-33295/multi?e=complete]]></Tracking>
+              <Tracking event="mute"><![CDATA[https://example.com/adv-33295/multi?e=mute]]></Tracking>
+              <Tracking event="unmute"><![CDATA[https://example.com/adv-33295/multi?e=unmute]]></Tracking>
+              <Tracking event="pause"><![CDATA[https://example.com/adv-33295/multi?e=pause]]></Tracking>
+              <Tracking event="resume"><![CDATA[https://example.com/adv-33295/multi?e=resume]]></Tracking>
+              <Tracking event="skip"><![CDATA[https://example.com/adv-33295/multi?e=skip]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://ogury.com/]]></ClickThrough>
+              <ClickTracking><![CDATA[https://example.com/adv-33295/multi?e=click]]></ClickTracking>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="640" height="360" bitrate="300" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-640x360.mp4]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="960" height="540" bitrate="800" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-960x540.mp4]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="1280" height="720" bitrate="1500" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-1280x720.mp4]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080" bitrate="2600" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-1920x1080.mp4]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="720" height="1280" bitrate="1300" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-720x1280.mp4]]></MediaFile>
+              <MediaFile delivery="progressive" type="video/quicktime" width="1280" height="720" bitrate="1500" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-1280x720.mp4?type=quicktime]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
