@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="adv-33295-companion">
+    <InLine>
+      <AdSystem>Ogury test</AdSystem>
+      <AdTitle>ADV-33295 companion</AdTitle>
+      <Error><![CDATA[https://example.com/adv-33295/companion?e=error&code=[ERRORCODE]]]></Error>
+      <Impression><![CDATA[https://example.com/adv-33295/companion?e=impression]]></Impression>
+      <Creatives>
+        <Creative id="adv-33295-companion-linear">
+          <Linear>
+            <Duration>00:00:15.018</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://example.com/adv-33295/companion?e=start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://example.com/adv-33295/companion?e=firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://example.com/adv-33295/companion?e=midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://example.com/adv-33295/companion?e=thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://example.com/adv-33295/companion?e=complete]]></Tracking>
+              <Tracking event="mute"><![CDATA[https://example.com/adv-33295/companion?e=mute]]></Tracking>
+              <Tracking event="unmute"><![CDATA[https://example.com/adv-33295/companion?e=unmute]]></Tracking>
+              <Tracking event="pause"><![CDATA[https://example.com/adv-33295/companion?e=pause]]></Tracking>
+              <Tracking event="resume"><![CDATA[https://example.com/adv-33295/companion?e=resume]]></Tracking>
+              <Tracking event="skip"><![CDATA[https://example.com/adv-33295/companion?e=skip]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://ogury.com/]]></ClickThrough>
+              <ClickTracking><![CDATA[https://example.com/adv-33295/companion?e=click]]></ClickTracking>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1280" height="720" bitrate="1500" scalable="true" maintainAspectRatio="true"><![CDATA[https://cdn.jsdelivr.net/gh/anthonyogury/vast-directory@main/adv-33295/video-1280x720.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+        <Creative id="adv-33295-companion-end">
+          <CompanionAds>
+            <Companion width="640" height="480">
+              <HTMLResource><![CDATA[<div id="adv33295-html" style="width:100%;height:100%;background:#c03;color:#fff;font:24px sans-serif;display:flex;align-items:center;justify-content:center">ADV-33295 HTML companion</div>]]></HTMLResource>
+              <TrackingEvents><Tracking event="creativeView"><![CDATA[https://example.com/adv-33295/companion?e=companion_view]]></Tracking></TrackingEvents>
+              <CompanionClickThrough><![CDATA[https://ogury.com/companion]]></CompanionClickThrough>
+              <CompanionClickTracking><![CDATA[https://example.com/adv-33295/companion?e=companion_click]]></CompanionClickTracking>
+            </Companion>
+          </CompanionAds>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
